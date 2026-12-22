@@ -1,0 +1,15 @@
+# Minimal dependencies for offline statistical calibration reproduction (reproduce.sh)
+numpy>=1.24
+scipy>=1.11
+
+# Optional: uncomment for full figure/animation rendering
+# matplotlib>=3.8
+# imageio>=2.34
+# imageio-ffmpeg>=0.5
+
+# Optional: uncomment for NR remnant fits and full upstream Bilby/GWOSC PE
+# astropy>=5.3
+# lalsuite>=7.21
+# bilby>=2.3
+# dynesty>=2.1
+# gwpy>=3.0

@@ -1,0 +1,38 @@
+{
+  "event": "GW240602_001317",
+  "started_utc": "2026-12-21T18:18:17.213852+00:00",
+  "glitch_test": {
+    "model": "Independent per-detector Sine-Gaussian glitch (H1 + L1, f0 in [25,250] Hz, Q in [2,30], hrss in [1e-23,1e-20], t0 in trig +/- 0.1s)",
+    "H1": {
+      "ln_B_Glitch_over_Noise": -0.12441313938148688,
+      "ln_B_err": 0.12513279913599834,
+      "max_log_likelihood_ratio_phase_marg": 6.782061636640993,
+      "ifo_noise_log_likelihood": -6141.660903012074,
+      "posterior_median": {
+        "hrss": 2.1103700167006717e-23,
+        "f0": 43.62193019585271,
+        "Q": 6.535153079428827,
+        "t0": 1401322415.1829333
+      }
+    },
+    "L1": {
+      "ln_B_Glitch_over_Noise": 0.5607179722434144,
+      "ln_B_err": 0.12891837287853708,
+      "max_log_likelihood_ratio_phase_marg": 8.20310753758544,
+      "ifo_noise_log_likelihood": -4785.461834329328,
+      "posterior_median": {
+        "hrss": 2.352501516958641e-23,
+        "f0": 37.7050265288984,
+        "Q": 4.901914974066257,
+        "t0": 1401322415.171894
+      }
+    },
+    "ln_B_Glitch_H1": -0.12441313938148688,
+    "ln_B_Glitch_L1": 0.5607179722434144,
+    "ln_B_Glitch_incoh_total": 0.43630483286192745,
+    "ln_B_Glitch_err": 0.179661248702272,
+    "ln_B_BBH_XPHM_over_Glitch": 7.759981167138073,
+    "ln_B_BBH_XAS_over_Glitch": 10.236706167138074,
+    "noise_log_evidence_H1L1_check": -10927.122737341402
+  }
+}
